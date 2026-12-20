@@ -1,0 +1,87 @@
+export const universeStats = [
+  {
+    id: "age",
+    value: "13.8",
+    unit: "billion years",
+    label: "Age of the universe",
+    note: "The best estimate from the cosmic microwave background and the expansion of space.",
+  },
+  {
+    id: "diameter",
+    value: "93",
+    unit: "billion light-years",
+    label: "Observable diameter",
+    note: "Space has expanded while light has been traveling, so the observable universe is wider than 13.8 billion light-years.",
+  },
+  {
+    id: "stars",
+    value: "100–400",
+    unit: "billion",
+    label: "Stars in the Milky Way",
+    note: "A range. The faintest stars are still difficult to count.",
+  },
+  {
+    id: "planets",
+    value: "8",
+    unit: "planets",
+    label: "Worlds around the Sun",
+    note: "Mercury through Neptune. Dwarf planets, including Pluto, are a separate class.",
+  },
+  {
+    id: "light",
+    value: "299,792",
+    unit: "km/s",
+    label: "Speed of light",
+    note: "In vacuum. Sunlight takes about 8 minutes 20 seconds to reach Earth.",
+  },
+  {
+    id: "exoplanets",
+    value: "5,000+",
+    unit: "confirmed",
+    label: "Planets beyond the Sun",
+    note: "The confirmed count keeps growing. Thousands of worlds are already known.",
+  },
+]
+
+export const featuredObjects = [
+  {
+    id: "saturn",
+    stage: "saturn" as const,
+    title: "Saturn",
+    meta: "Gas giant",
+    copy: "Rings of ice and rock, only tens of meters thick, around a planet less dense than water.",
+    href: "/solar-system?planet=saturn",
+  },
+  {
+    id: "earth",
+    stage: "earth" as const,
+    title: "Earth",
+    meta: "Terrestrial planet",
+    copy: "The only world known to keep liquid water on its surface and life in that water.",
+    href: "/solar-system?planet=earth",
+  },
+  {
+    id: "orion",
+    stage: "orion" as const,
+    title: "Orion Nebula",
+    meta: "Stellar nursery",
+    copy: "A cloud about 1,300 light-years away where new stars are switching on.",
+    href: "/deep-space?object=orion",
+  },
+  {
+    id: "m87",
+    stage: "m87" as const,
+    title: "M87 black hole",
+    meta: "Supermassive black hole",
+    copy: "About 6.5 billion suns of mass. Humanity photographed its shadow in 2019.",
+    href: "/deep-space?object=m87",
+  },
+  {
+    id: "milky-way",
+    stage: "milky-way" as const,
+    title: "Milky Way",
+    meta: "Barred spiral",
+    copy: "Our galaxy, about 100,000 light-years across, seen here as a schematic disk.",
+    href: "/deep-space?object=milky-way",
+  },
+]
